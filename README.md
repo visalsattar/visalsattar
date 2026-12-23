@@ -2,7 +2,10 @@
 
 # Visal Sattar
 
-<img src="./banner.svg" width="100%" alt="Visal Sattar. Computer Science Graduate | Cybersecurity | Focused on Offensive Security &amp; AI Red Teaming" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/title-screen.png" />
+  <img src="./assets/title-screen.webp" width="100%" alt="Visal Sattar. Computer Science Graduate | Cybersecurity | Focused on Offensive Security &amp; AI Red Teaming. A 3D cyber samurai with a white cat on his shoulder guards a night city." />
+</picture>
 
 [![Location](https://img.shields.io/badge/LOCATION-PESHAWAR_PK-0D1117?style=for-the-badge&logo=googlemaps&logoColor=00E5FF)](#)
 [![Education](https://img.shields.io/badge/BS_COMPUTER_SCIENCE-OCT_2026-0D1117?style=for-the-badge&logo=databricks&logoColor=00E5FF)](#)
@@ -12,7 +15,6 @@
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-VISALSATTAR-0D1117?style=for-the-badge)](https://linkedin.com/in/visalsattar)
 
 </div>
-<br>
 
 ### What I do
 
@@ -26,12 +28,36 @@ Computer Science graduate (BS, Oct 2026, The University of Agriculture, Peshawar
 
 ---
 
+### Level 1: pick a mission
+
+<div align="center">
+
+<a href="https://github.com/visalsattar/AI-Based-Intrusion-Detection-System-for-Real-Time-Threat-Detection"><img src="./assets/mission-ids.svg" width="32%" alt="AI-based intrusion detection system" /></a>
+<a href="https://github.com/visalsattar/Underwater_Trash_Detection_with_YOLOv8"><img src="./assets/mission-trash.svg" width="32%" alt="Underwater trash detection with YOLOv8" /></a>
+<a href="https://visalsattar.github.io"><img src="./assets/mission-portfolio.svg" width="32%" alt="Security portfolio site" /></a>
+
+</div>
+
+---
+
 ### AI-based intrusion detection system (IDS)
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ids-city.png" />
+  <img src="./assets/ids-city.webp" width="100%" alt="3D city showing the IDS pipeline: traffic, capture, 78 features, Random Forest and Autoencoder, fusion, Redis, dashboard" />
+</picture>
+
 **[Repository →](https://github.com/visalsattar/AI-Based-Intrusion-Detection-System-for-Real-Time-Threat-Detection)** · Final-year project, Jan 2025 to Oct 2026 (submitted May 2026; validation continued after submission)
 
 I was the sole developer on a three-person team. I wrote all the code and made the architecture and model decisions; my teammates wrote the thesis document.
 
 > A real-time pipeline that captures network traffic, scores it with a Random Forest and an Autoencoder trained on CICIDS2017, and sends enriched alerts to a React dashboard. A CNN was trained offline for comparison and is not part of the live pipeline.
+
+- **Results:** Evaluated on a held-out split (45,149 flows; last 20% of rows, unshuffled) of the CICIDS2017 DDoS file (225,745 rows). The Random Forest reached 99.50% F1. The Autoencoder reached 53.78% F1 (59.78% precision, 48.88% recall) at its operating point. Both numbers are as measured, and they cover DDoS traffic only.
+
+<details>
+<summary><b>Open the full mission file: how it works, testing and known limits</b></summary>
+<br>
 
 ```mermaid
 graph LR
@@ -50,12 +76,13 @@ graph LR
 ```
 
 - **Live Capture:** A Scapy sniffer runs on the Windows host through Npcap (as Administrator) and captures TCP and UDP traffic. My own feature extractor rebuilds the 78 CICFlowMeter flow features the models were trained on from packet headers and timing.
-- **Results:** Evaluated on a held-out split (45,149 flows; last 20% of rows, unshuffled) of the CICIDS2017 DDoS file (225,745 rows). The Random Forest reached 99.50% F1. The Autoencoder reached 53.78% F1 (59.78% precision, 48.88% recall) at its operating point. Both numbers are as measured, and they cover DDoS traffic only.
 - **Real-Time Alerts:** Detections flow through Redis Streams to Flask and out to the React dashboard over Socket.IO, enriched with GeoIP and AbuseIPDB data. Unconfirmed anomaly alerts are capped at MEDIUM severity so they can't trigger blocking.
 - **Deployment:** Redis, Flask, and React run in Docker Compose; capture stays on the host. The backend waits for Redis to pass its healthcheck before it starts, so a slow Redis start doesn't crash it.
 - **Replay & Live Testing:** Replaying CIC's raw Friday pcap through the live pipeline gave 99.4% recall at 100% precision, after I found and fixed three extractor mismatches that had cut recall to 52%. This shows that my live features match the ones the models were trained on. It does not show detection of new attacks. On live floods from my own devices the ML models did not detect the attack, so I added a model-independent connection-rate rule that caught a real phone's flood within 1 second.
 - **Testing:** An automated pytest suite (222 tests) covers preprocessing, train/test leakage, fusion logic, flow scoring, route security and blocking behaviour.
 - **Not Done Yet:** No end-to-end capture-to-browser latency measurement (only Redis-to-dashboard delivery, 2.5 ms median, is measured), and the ML models do not detect attack types or traffic shapes they were not trained on.
+
+</details>
 
 **Tech Stack:** Python 3.11 | Scapy | Npcap | TensorFlow/Keras | scikit-learn | Flask | Redis Streams | Socket.IO | React | Docker Compose
 
@@ -65,6 +92,10 @@ graph LR
 **[Repository →](https://github.com/visalsattar/Underwater_Trash_Detection_with_YOLOv8)** · Personal project, Feb 2024 to Dec 2024
 
 A Flask web app that runs a YOLOv8s segmentation model, fine-tuned on the TrashCan underwater dataset, on an uploaded image and returns it with labelled bounding boxes.
+
+<details>
+<summary><b>Open the full mission file: training, datasets and the web app</b></summary>
+<br>
 
 ```mermaid
 graph LR
@@ -82,9 +113,15 @@ graph LR
 - **Dataset Comparison:** Compared four trash datasets (TrashCan, Trash-ICRA19, Drinking Waste, UAVVaste) in Colab, normalising bounding boxes into YOLO format with Python and OpenCV.
 - **Web Service:** A Flask app that returns uploaded images with labelled detections, with filename sanitisation and an image-type allowlist. Segmentation masks are predicted but not yet rendered.
 
+</details>
+
 **Tech Stack:** Python | YOLOv8 | PyTorch | OpenCV | Flask | Google Colab
 
 ---
+
+<img src="./assets/home-base.svg" width="100%" alt="Level 3, home base: a pixel-art room with a desk, three monitors, books named after the tools I use and a sleeping white cat" />
+
+<img src="./assets/player-stats.svg" width="100%" alt="Level 4, player stats: 222 automated tests, 78 flow features, 99.50% F1 for the Random Forest on a held-out CICIDS2017 split (DDoS only), 2.5 ms median delivery from Redis to the dashboard" />
 
 ### Experience
 
