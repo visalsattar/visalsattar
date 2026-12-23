@@ -89,6 +89,12 @@ graph LR
 ---
 
 ### Underwater trash detection with YOLOv8
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/trash-sea.png" />
+  <img src="./assets/trash-sea.webp" width="100%" alt="3D underwater scene: a diving robot lights up a bottle, a can, a bag and a fish while labelled detection boxes appear around them" />
+</picture>
+
 **[Repository →](https://github.com/visalsattar/Underwater_Trash_Detection_with_YOLOv8)** · Personal project, Feb 2024 to Dec 2024
 
 A Flask web app that runs a YOLOv8s segmentation model, fine-tuned on the TrashCan underwater dataset, on an uploaded image and returns it with labelled bounding boxes.
@@ -119,9 +125,9 @@ graph LR
 
 ---
 
-<img src="./assets/home-base.svg" width="100%" alt="Level 3, home base: a pixel-art room with a desk, three monitors, books named after the tools I use and a sleeping white cat" />
+<img src="./assets/home-base.svg" width="100%" alt="Level 4, home base: a pixel-art room with a desk, three monitors, books named after the tools I use and a sleeping white cat" />
 
-<img src="./assets/player-stats.svg" width="100%" alt="Level 4, player stats: 222 automated tests, 78 flow features, 99.50% F1 for the Random Forest on a held-out CICIDS2017 split (DDoS only), 2.5 ms median delivery from Redis to the dashboard" />
+<img src="./assets/player-stats.svg" width="100%" alt="Level 5, player stats: 222 automated tests, 78 flow features, 99.50% F1 for the Random Forest on a held-out CICIDS2017 split (DDoS only), 2.5 ms median delivery from Redis to the dashboard" />
 
 ### Experience
 
