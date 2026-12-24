@@ -12,9 +12,11 @@
 
 </div>
 
-I build network security tools and then test where they break. I'm looking for entry-level roles in penetration testing, security engineering or security analysis: on-site in Pakistan, remote, or abroad.
+I'm a Computer Science graduate (BS, The University of Agriculture, Peshawar, October 2026) based in Peshawar, Pakistan. I build network security tools and then test where they break. My final-year intrusion detection system, which I built as the sole developer on a three-person team, captures live traffic, scores every flow with machine learning and sends alerts to a dashboard in real time.
 
-**Tools:** Python, Scapy, Npcap, scikit-learn, TensorFlow, YOLOv8, Flask, Redis, Docker, Linux, PowerShell, Git
+I'm looking for entry-level roles in penetration testing, security engineering or security analysis: on-site in Pakistan, remote, or abroad.
+
+**Skills:** network traffic analysis · intrusion detection · machine learning for security · Python · Scapy · Npcap · scikit-learn · TensorFlow · YOLOv8 · Flask · Redis · Docker · SQL · Linux · PowerShell · Git
 
 <img src="./assets/player-stats.svg" width="100%" alt="Measured results from my intrusion detection system: 99.4% replay recall, up from 52% after I fixed three feature-extraction bugs; a real flood from my phone caught in under 1 second by my rate rule after the ML models missed it; 99.50% F1 for the Random Forest on a held-out CICIDS2017 split, DDoS only; 280 automated tests, all passing" />
 
