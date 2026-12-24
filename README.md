@@ -7,13 +7,12 @@
   <img src="./assets/title-screen.webp" width="100%" alt="Visal Sattar. Computer Science Graduate | Cybersecurity | Focused on Offensive Security &amp; AI Red Teaming. A 3D cyber samurai with a white cat on his shoulder guards a night city." />
 </picture>
 
-[![Location](https://img.shields.io/badge/LOCATION-PESHAWAR_PK-0D1117?style=for-the-badge&logo=googlemaps&logoColor=00E5FF)](#)
-[![Education](https://img.shields.io/badge/BS_COMPUTER_SCIENCE-OCT_2026-0D1117?style=for-the-badge&logo=databricks&logoColor=00E5FF)](#)
-[![Security+](https://img.shields.io/badge/SECURITY%2B-IN_PROGRESS_EARLY_2027-0D1117?style=for-the-badge&logo=comptia&logoColor=00E5FF)](#)
-[![Email](https://img.shields.io/badge/EMAIL-VISALSATTAR.DEV%40GMAIL.COM-0D1117?style=for-the-badge&logo=minutemailer&logoColor=00E5FF)](mailto:visalsattar.dev@gmail.com)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISALSATTAR.GITHUB.IO-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF)](https://visalsattar.github.io)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-VISALSATTAR-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzAwRTVGRiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4K)](https://linkedin.com/in/visalsattar)
-[![CV](https://img.shields.io/badge/CV-DOWNLOAD_PDF-0D1117?style=for-the-badge&logo=readdotcv&logoColor=00E5FF)](https://visalsattar.github.io/assets/Visal_Sattar_CV.pdf)
+<img src="./assets/menu-sheet.svg" width="100%" alt="Character sheet. Base: Peshawar, Pakistan. Class: BS Computer Science, completed October 2026. Side quest: CompTIA Security+, in progress, exam early 2027." />
+
+<a href="mailto:visalsattar.dev@gmail.com"><img src="./assets/menu-email.svg" width="49%" alt="Email: visalsattar.dev@gmail.com" /></a>
+<a href="https://visalsattar.github.io"><img src="./assets/menu-portfolio.svg" width="49%" alt="Portfolio: visalsattar.github.io" /></a>
+<a href="https://linkedin.com/in/visalsattar"><img src="./assets/menu-linkedin.svg" width="49%" alt="LinkedIn: in/visalsattar" /></a>
+<a href="https://visalsattar.github.io/assets/Visal_Sattar_CV.pdf"><img src="./assets/menu-cv.svg" width="49%" alt="CV: download the PDF" /></a>
 
 </div>
 
