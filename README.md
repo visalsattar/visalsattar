@@ -18,7 +18,7 @@ I'm looking for entry-level roles in penetration testing, security engineering o
 
 **Skills:** network traffic analysis · intrusion detection · machine learning for security · Python · Scapy · Npcap · scikit-learn · TensorFlow · YOLOv8 · Flask · Redis · Docker · SQL · Linux · PowerShell · Git
 
-<img src="./assets/player-stats.svg" width="100%" alt="Measured results from my intrusion detection system: 99.4% replay recall, up from 52% after I fixed three feature-extraction bugs; a real flood from my phone caught in under 1 second by my rate rule after the ML models missed it; 99.50% F1 for the Random Forest on a held-out CICIDS2017 split, DDoS only; 280 automated tests, all passing" />
+<p align="center"><img src="./assets/player-stats.svg" width="460" alt="Measured results from my intrusion detection system: 99.4% replay recall, up from 52% after I fixed three feature-extraction bugs; a real flood from my phone caught in under 1 second by my rate rule after the ML models missed it; 99.50% F1 for the Random Forest on a held-out CICIDS2017 split, DDoS only; 280 automated tests, all passing" /></p>
 
 ---
 
@@ -31,7 +31,7 @@ My [portfolio site](https://visalsattar.github.io) has a step-through demo of th
   <img src="./assets/ids-city.webp" width="100%" alt="3D city showing the IDS pipeline: traffic, capture, 78 features, Random Forest and Autoencoder, fusion, Redis, dashboard" />
 </picture>
 
-**[Repository →](https://github.com/visalsattar/AI-Based-Intrusion-Detection-System-for-Real-Time-Threat-Detection)** · Final-year project, Jan 2025 to Oct 2026 (submitted May 2026; validation continued after submission)
+**[Repository →](https://github.com/visalsattar/AI-Based-Intrusion-Detection-System-for-Real-Time-Threat-Detection)** · Final-year project, Jan 2025 to Oct 2026 (viva 5 Oct 2026)
 
 A real-time pipeline that captures network traffic, scores it with a Random Forest and an Autoencoder trained on CICIDS2017, and sends enriched alerts to a React dashboard. A CNN was trained offline for comparison and is not part of the live pipeline.
 
