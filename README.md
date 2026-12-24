@@ -1,7 +1,5 @@
 <div align="center">
 
-# Visal Sattar
-
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/title-screen.png" />
   <img src="./assets/title-screen.webp" width="100%" alt="Visal Sattar. Computer Science Graduate | Cybersecurity | Focused on Offensive Security &amp; AI Red Teaming. A 3D cyber samurai with a white cat on his shoulder guards a night city." />
