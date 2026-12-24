@@ -5,32 +5,25 @@
   <img src="./assets/title-screen.webp" width="100%" alt="Visal Sattar. Computer Science Graduate | Cybersecurity | Focused on Offensive Security &amp; AI Red Teaming. A 3D cyber samurai with a white cat on his shoulder guards a night city." />
 </picture>
 
-<img src="./assets/row-head-about.svg" width="560" alt="About" /><br>
-<img src="./assets/row-location.svg" width="560" alt="Location: Peshawar, Pakistan" /><br>
-<img src="./assets/row-degree.svg" width="560" alt="Degree: BS Computer Science, October 2026" /><br>
-<img src="./assets/row-security.svg" width="560" alt="CompTIA Security+: in progress, exam early 2027" /><br>
-<img src="./assets/row-head-connect.svg" width="560" alt="Connect" /><br>
-<a href="mailto:visalsattar.dev@gmail.com"><img src="./assets/row-email.svg" width="560" alt="Email: visalsattar.dev@gmail.com" /></a><br>
-<a href="https://visalsattar.github.io"><img src="./assets/row-portfolio.svg" width="560" alt="Portfolio: visalsattar.github.io" /></a><br>
-<a href="https://linkedin.com/in/visalsattar"><img src="./assets/row-linkedin.svg" width="560" alt="LinkedIn: in/visalsattar" /></a><br>
-<a href="https://visalsattar.github.io/assets/Visal_Sattar_CV.pdf"><img src="./assets/row-cv.svg" width="560" alt="CV: download the PDF" /></a><br>
+<a href="mailto:visalsattar.dev@gmail.com"><img src="./assets/connect-email.svg" width="24%" alt="Email visalsattar.dev@gmail.com" /></a>
+<a href="https://visalsattar.github.io"><img src="./assets/connect-portfolio.svg" width="24%" alt="Portfolio site visalsattar.github.io" /></a>
+<a href="https://linkedin.com/in/visalsattar"><img src="./assets/connect-linkedin.svg" width="24%" alt="LinkedIn in/visalsattar" /></a>
+<a href="https://visalsattar.github.io/assets/Visal_Sattar_CV.pdf"><img src="./assets/connect-cv.svg" width="24%" alt="Download CV (PDF)" /></a>
 
 </div>
 
-### What I do
-
-**Who I am:** Computer Science graduate (BS, Oct 2026, The University of Agriculture, Peshawar) who builds network security tools and tests where they break, aiming for offensive security and AI red teaming.<br>
-**Best project:** an [AI-based intrusion detection system](https://github.com/visalsattar/AI-Based-Intrusion-Detection-System-for-Real-Time-Threat-Detection) that captures live traffic, scores every flow with machine learning, and sends alerts to a real-time dashboard.<br>
-**Looking for:** entry-level roles in penetration testing, security engineering or security analysis: on-site in Pakistan, remote, or abroad.
+I build network security tools and then test where they break. I'm looking for entry-level roles in penetration testing, security engineering or security analysis: on-site in Pakistan, remote, or abroad.
 
 - **Network Security:** Live packet capture, intrusion detection, network traffic analysis, GeoIP and AbuseIPDB lookups
 - **Hands-on Tools:** Scapy, Npcap, Linux, Windows, PowerShell, Docker, Git
 - **Computer Vision:** YOLOv8 object detection and segmentation, dataset preparation, fine-tuning
 - **Systems & Infrastructure:** Docker Compose, Redis Streams, Flask, Socket.IO
 
+<img src="./assets/player-stats.svg" width="100%" alt="Measured results from my intrusion detection system: 99.4% replay recall, up from 52% after I fixed three feature-extraction bugs; a real flood from my phone caught in under 1 second by my rate rule after the ML models missed it; 99.50% F1 for the Random Forest on a held-out CICIDS2017 split, DDoS only; 280 automated tests, all passing" />
+
 ---
 
-### Level 1: pick a mission
+### Level 1: projects
 
 <div align="center">
 
@@ -42,8 +35,6 @@
 
 ---
 
-### Level 2: AI-based intrusion detection system (IDS)
-
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ids-city.png" />
   <img src="./assets/ids-city.webp" width="100%" alt="3D city showing the IDS pipeline: traffic, capture, 78 features, Random Forest and Autoencoder, fusion, Redis, dashboard" />
@@ -51,15 +42,15 @@
 
 **[Repository →](https://github.com/visalsattar/AI-Based-Intrusion-Detection-System-for-Real-Time-Threat-Detection)** · Final-year project, Jan 2025 to Oct 2026 (submitted May 2026; validation continued after submission)
 
-I was the sole developer on a three-person team. I wrote all the code and made the architecture and model decisions; my teammates wrote the thesis document.
-
-> A real-time pipeline that captures network traffic, scores it with a Random Forest and an Autoencoder trained on CICIDS2017, and sends enriched alerts to a React dashboard. A CNN was trained offline for comparison and is not part of the live pipeline.
-
-- **Results:** Evaluated on a held-out split (45,149 flows; last 20% of rows, unshuffled) of the CICIDS2017 DDoS file (225,745 rows). The Random Forest reached 99.50% F1. The Autoencoder reached 53.78% F1 (59.78% precision, 48.88% recall) at its operating point. Both numbers are as measured, and they cover DDoS traffic only.
+A real-time pipeline that captures network traffic, scores it with a Random Forest and an Autoencoder trained on CICIDS2017, and sends enriched alerts to a React dashboard. A CNN was trained offline for comparison and is not part of the live pipeline.
 
 <details>
-<summary><b>Open the full mission file: how it works, testing and known limits</b></summary>
+<summary><b>Details: how it works, results, testing and known limits</b></summary>
 <br>
+
+I was the sole developer on a three-person team. I wrote all the code and made the architecture and model decisions; my teammates wrote the thesis document.
+
+- **Results:** Evaluated on a held-out split (45,149 flows; last 20% of rows, unshuffled) of the CICIDS2017 DDoS file (225,745 rows). The Random Forest reached 99.50% F1. The Autoencoder reached 53.78% F1 (59.78% precision, 48.88% recall) at its operating point. Both numbers are as measured, and they cover DDoS traffic only.
 
 ```mermaid
 graph LR
@@ -90,8 +81,6 @@ graph LR
 
 ---
 
-### Level 3: Underwater trash detection with YOLOv8
-
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/trash-sea.png" />
   <img src="./assets/trash-sea.webp" width="100%" alt="3D underwater scene: a diving robot lights up a bottle, a can, a bag and a fish while labelled detection boxes appear around them" />
@@ -102,7 +91,7 @@ graph LR
 A Flask web app that runs a YOLOv8s segmentation model, fine-tuned on the TrashCan underwater dataset, on an uploaded image and returns it with labelled bounding boxes.
 
 <details>
-<summary><b>Open the full mission file: training, datasets and the web app</b></summary>
+<summary><b>Details: training, datasets and the web app</b></summary>
 <br>
 
 ```mermaid
@@ -127,9 +116,6 @@ graph LR
 
 ---
 
-<img src="./assets/home-base.svg" width="100%" alt="Level 4, home base: a pixel-art room with a desk, three monitors, books named after the tools I use and a sleeping white cat" />
-
-<img src="./assets/player-stats.svg" width="100%" alt="Level 5, player stats: 280 automated tests, 78 flow features, 99.50% F1 for the Random Forest on a held-out CICIDS2017 split (DDoS only), 2.5 ms median delivery from Redis to the dashboard" />
 
 ### Experience
 
