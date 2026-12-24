@@ -40,7 +40,7 @@ Computer Science graduate (BS, Oct 2026, The University of Agriculture, Peshawar
 
 ---
 
-### AI-based intrusion detection system (IDS)
+### Level 2: AI-based intrusion detection system (IDS)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ids-city.png" />
@@ -78,9 +78,9 @@ graph LR
 - **Live Capture:** A Scapy sniffer runs on the Windows host through Npcap (as Administrator) and captures TCP and UDP traffic. My own feature extractor rebuilds the 78 CICFlowMeter flow features the models were trained on from packet headers and timing.
 - **Real-Time Alerts:** Detections flow through Redis Streams to Flask and out to the React dashboard over Socket.IO, enriched with GeoIP and AbuseIPDB data. Unconfirmed anomaly alerts are capped at MEDIUM severity so they can't trigger blocking.
 - **Deployment:** Redis, Flask, and React run in Docker Compose; capture stays on the host. The backend waits for Redis to pass its healthcheck before it starts, so a slow Redis start doesn't crash it.
-- **Replay & Live Testing:** Replaying CIC's raw Friday pcap through the live pipeline gave 99.4% recall at 100% precision, after I found and fixed three extractor mismatches that had cut recall to 52%. This shows that my live features match the ones the models were trained on. It does not show detection of new attacks. On live floods from my own devices the ML models did not detect the attack, so I added a model-independent connection-rate rule that caught a real phone's flood within 1 second.
+- **Replay & Live Testing:** Replaying CIC's raw Friday pcap through the live pipeline gave 99.4% recall at 100% precision, after I found and fixed three extractor mismatches that had cut recall to 52%. This shows that my live features match the ones the models were trained on. It does not show detection of new attacks. On live floods from my own devices the ML models did not detect them, so I added a model-independent connection-rate rule that caught a real flood from my phone within 1 second.
 - **Testing:** An automated pytest suite (222 tests) covers preprocessing, train/test leakage, fusion logic, flow scoring, route security and blocking behaviour.
-- **Not Done Yet:** No end-to-end capture-to-browser latency measurement (only Redis-to-dashboard delivery, 2.5 ms median, is measured), and the ML models do not detect attack types or traffic shapes they were not trained on.
+- **Known Limits:** Latency is measured only from Redis to the dashboard (2.5 ms median), not end to end from capture to browser. The ML models do not detect attack types or traffic shapes they were not trained on; that's why the rate rule exists.
 
 </details>
 
@@ -88,7 +88,7 @@ graph LR
 
 ---
 
-### Underwater trash detection with YOLOv8
+### Level 3: Underwater trash detection with YOLOv8
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/trash-sea.png" />
