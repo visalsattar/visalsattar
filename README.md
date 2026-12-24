@@ -81,7 +81,7 @@ graph LR
 - **Real-Time Alerts:** Detections flow through Redis Streams to Flask and out to the React dashboard over Socket.IO, enriched with GeoIP and AbuseIPDB data. Unconfirmed anomaly alerts are capped at MEDIUM severity so they can't trigger blocking.
 - **Deployment:** Redis, Flask, and React run in Docker Compose; capture stays on the host. The backend waits for Redis to pass its healthcheck before it starts, so a slow Redis start doesn't crash it.
 - **Replay & Live Testing:** Replaying CIC's raw Friday pcap through the live pipeline gave 99.4% recall at 100% precision, after I found and fixed three extractor mismatches that had cut recall to 52%. This shows that my live features match the ones the models were trained on. It does not show detection of new attacks. On live floods from my own devices the ML models did not detect them, so I added a model-independent connection-rate rule that caught a real flood from my phone within 1 second.
-- **Testing:** An automated pytest suite (222 tests) covers preprocessing, train/test leakage, fusion logic, flow scoring, route security and blocking behaviour.
+- **Testing:** An automated pytest suite (280 tests, all passing) covers preprocessing, train/test leakage, fusion logic, flow scoring, route security and blocking behaviour.
 - **Known Limits:** Latency is measured only from Redis to the dashboard (2.5 ms median), not end to end from capture to browser. The ML models do not detect attack types or traffic shapes they were not trained on; that's why the rate rule exists.
 
 </details>
@@ -129,7 +129,7 @@ graph LR
 
 <img src="./assets/home-base.svg" width="100%" alt="Level 4, home base: a pixel-art room with a desk, three monitors, books named after the tools I use and a sleeping white cat" />
 
-<img src="./assets/player-stats.svg" width="100%" alt="Level 5, player stats: 222 automated tests, 78 flow features, 99.50% F1 for the Random Forest on a held-out CICIDS2017 split (DDoS only), 2.5 ms median delivery from Redis to the dashboard" />
+<img src="./assets/player-stats.svg" width="100%" alt="Level 5, player stats: 280 automated tests, 78 flow features, 99.50% F1 for the Random Forest on a held-out CICIDS2017 split (DDoS only), 2.5 ms median delivery from Redis to the dashboard" />
 
 ### Experience
 
