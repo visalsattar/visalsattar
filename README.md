@@ -13,6 +13,7 @@
 [![Email](https://img.shields.io/badge/EMAIL-VISALSATTAR.DEV%40GMAIL.COM-0D1117?style=for-the-badge&logo=minutemailer&logoColor=00E5FF)](mailto:visalsattar.dev@gmail.com)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISALSATTAR.GITHUB.IO-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF)](https://visalsattar.github.io)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-VISALSATTAR-0D1117?style=for-the-badge)](https://linkedin.com/in/visalsattar)
+[![CV](https://img.shields.io/badge/CV-DOWNLOAD_PDF-0D1117?style=for-the-badge&logo=readdotcv&logoColor=00E5FF)](https://visalsattar.github.io/assets/Visal_Sattar_CV.pdf)
 
 </div>
 
@@ -141,5 +142,5 @@ graph LR
 
 ### Certifications
 
-- **Google Cybersecurity Professional Certificate**, Google (Coursera), completed May 2026
+- **Google Cybersecurity Professional Certificate**, Google (Coursera), completed May 2026 · [Verify on Credly ↗](https://www.credly.com/go/uoRYycZS)
 - **CompTIA Security+**, in progress, exam planned for early 2027
