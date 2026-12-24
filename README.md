@@ -5,7 +5,7 @@
   <img src="./assets/title-screen.webp" width="100%" alt="Visal Sattar. Computer Science Graduate | Cybersecurity | Focused on Offensive Security &amp; AI Red Teaming. A 3D cyber samurai with a white cat on his shoulder guards a night city." />
 </picture>
 
-<img src="./assets/menu-sheet.svg" width="100%" alt="Character sheet. Base: Peshawar, Pakistan. Class: BS Computer Science, completed October 2026. Side quest: CompTIA Security+, in progress, exam early 2027." />
+<img src="./assets/menu-inventory.svg" width="100%" alt="Inventory. Base: Peshawar, Pakistan. Degree: BS Computer Science, completed October 2026. CompTIA Security+: in progress, exam early 2027." />
 
 <a href="mailto:visalsattar.dev@gmail.com"><img src="./assets/menu-email.svg" width="49%" alt="Email: visalsattar.dev@gmail.com" /></a>
 <a href="https://visalsattar.github.io"><img src="./assets/menu-portfolio.svg" width="49%" alt="Portfolio: visalsattar.github.io" /></a>
