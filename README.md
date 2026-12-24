@@ -19,13 +19,14 @@
 
 ### What I do
 
-Computer Science graduate (BS, Oct 2026, The University of Agriculture, Peshawar). I build network security tools and machine-learning applications, and I like finding where my own systems break. I'm open to entry-level cybersecurity roles and working toward offensive security and AI red teaming.
+**Who I am:** Computer Science graduate (BS, Oct 2026, The University of Agriculture, Peshawar) who builds network security tools and tests where they break, aiming for offensive security and AI red teaming.<br>
+**Best project:** an [AI-based intrusion detection system](https://github.com/visalsattar/AI-Based-Intrusion-Detection-System-for-Real-Time-Threat-Detection) that captures live traffic, scores every flow with machine learning, and sends alerts to a real-time dashboard.<br>
+**Looking for:** entry-level roles in penetration testing, security engineering or security analysis: on-site in Pakistan, remote, or abroad.
 
 - **Network Security:** Live packet capture, intrusion detection, network traffic analysis, GeoIP and AbuseIPDB lookups
 - **Hands-on Tools:** Scapy, Npcap, Linux, Windows, PowerShell, Docker, Git
 - **Computer Vision:** YOLOv8 object detection and segmentation, dataset preparation, fine-tuning
 - **Systems & Infrastructure:** Docker Compose, Redis Streams, Flask, Socket.IO
-- **Looking For:** junior roles in penetration testing, security engineering or security analysis
 
 ---
 
