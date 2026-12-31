@@ -54,8 +54,8 @@ graph LR
     D --> G[(Redis Streams)]
     G --> H[React Dashboard <br> + GeoIP / AbuseIPDB]
 
-    classDef default fill:#0D1117,stroke:#00E5FF,stroke-width:1px,color:#E6EDF3;
-    classDef highlight fill:#00E5FF,stroke:#00E5FF,color:#000000;
+    classDef default fill:#23694f,stroke:#7fcfa4,stroke-width:2px,color:#ffffff;
+    classDef highlight fill:#f2c879,stroke:#b9853a,stroke-width:2px,color:#141b24;
     class A,H highlight;
 ```
 
@@ -92,8 +92,8 @@ graph LR
     C --> D[Bounding Boxes <br> + Class Labels]
     D --> G[Labelled Image <br> Output]
 
-    classDef default fill:#0D1117,stroke:#00E5FF,stroke-width:1px,color:#E6EDF3;
-    classDef highlight fill:#00E5FF,stroke:#00E5FF,color:#000000;
+    classDef default fill:#23694f,stroke:#7fcfa4,stroke-width:2px,color:#ffffff;
+    classDef highlight fill:#f2c879,stroke:#b9853a,stroke-width:2px,color:#141b24;
     class A,G highlight;
 ```
 
