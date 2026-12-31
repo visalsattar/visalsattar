@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/title-screen.png" />
-  <img src="./assets/title-screen.webp" width="100%" alt="Visal Sattar. Computer Science Graduate | Cybersecurity | Focused on Offensive Security &amp; AI Red Teaming. A 3D cyber samurai with a white cat on his shoulder guards a night city." />
+  <img src="./assets/title-screen.webp" width="100%" alt="Visal Sattar. Computer Science Graduate | Cybersecurity | Focused on Offensive Security &amp; AI Red Teaming. Pixel art room at night: a person works at a computer that watches network traffic, a white cat sits on the rug, and a window looks out over the city." />
 </picture>
 
 <a href="mailto:visalsattar.dev@gmail.com"><img src="./assets/connect-email.svg" width="24%" alt="Email visalsattar.dev@gmail.com" /></a>
@@ -27,8 +27,8 @@ I'm looking for entry-level roles in penetration testing, security engineering o
 My [portfolio site](https://visalsattar.github.io) has a step-through demo of the IDS, a terminal you can type into and an AI-guard puzzle.
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ids-city.png" />
-  <img src="./assets/ids-city.webp" width="100%" alt="3D city showing the IDS pipeline: traffic, capture, 78 features, Random Forest and Autoencoder, fusion, Redis, dashboard" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ids-pipeline.png" />
+  <img src="./assets/ids-pipeline.webp" width="100%" alt="Pixel art rooms showing the IDS pipeline: network traffic drops into capture, then 78 features, Random Forest and Autoencoder, fusion, Redis, dashboard. Each room lights up as the traffic reaches it." />
 </picture>
 
 **[Repository →](https://github.com/visalsattar/AI-Based-Intrusion-Detection-System-for-Real-Time-Threat-Detection)** · Final-year project, Jan 2025 to May 2026, with further testing and fixes up to the viva (5 Oct 2026)
@@ -74,7 +74,7 @@ graph LR
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/trash-sea.png" />
-  <img src="./assets/trash-sea.webp" width="100%" alt="3D underwater scene: a diving robot lights up a bottle, a can, a bag and a fish while labelled detection boxes appear around them" />
+  <img src="./assets/trash-sea.webp" width="100%" alt="Pixel art underwater scene: a diving robot shines its lamp along the sea floor, and labelled detection boxes appear around a bottle, a can and a bag" />
 </picture>
 
 **[Repository →](https://github.com/visalsattar/Underwater_Trash_Detection_with_YOLOv8)** · Personal project, Feb 2024 to Dec 2024
