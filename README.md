@@ -1,7 +1,7 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/title-screen.png" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/title-screen-still.webp" />
   <img src="./assets/title-screen.webp" width="100%" alt="Visal Sattar. Computer Science Graduate | Cybersecurity | Focused on Offensive Security &amp; AI Red Teaming. Pixel art room at night: a person works at a computer that watches network traffic, a white cat sits on the rug, and a window looks out over the city." />
 </picture>
 
@@ -32,7 +32,7 @@ My [portfolio site](https://visalsattar.github.io) has a step-through demo of my
 ### Projects
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ids-pipeline.png" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ids-pipeline-still.webp" />
   <img src="./assets/ids-pipeline.webp" width="100%" alt="Pixel art rooms showing the IDS pipeline: network traffic drops into capture, then 78 features, Random Forest and Autoencoder, fusion, Redis, dashboard. Each room lights up as the traffic reaches it." />
 </picture>
 
@@ -80,7 +80,7 @@ graph LR
 ---
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/trash-sea.png" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/trash-sea-still.webp" />
   <img src="./assets/trash-sea.webp" width="100%" alt="Pixel art underwater scene: a diving robot shines its lamp along the sea floor, and labelled detection boxes appear around a bottle, a can and a bag" />
 </picture>
 
@@ -118,7 +118,7 @@ graph LR
 
 Security side projects, Oct to Nov 2026
 
-<a href="https://github.com/visalsattar/phishing-triage-toolkit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-phishing.png" /><img align="left" src="./assets/card-phishing.webp" width="38%" alt="Phishing triage toolkit: an inbox is checked line by line, and the bad email hangs from a fishing hook" /></picture></a>
+<a href="https://github.com/visalsattar/phishing-triage-toolkit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-phishing-still.webp" /><img align="left" src="./assets/card-phishing.webp" width="38%" alt="Phishing triage toolkit: an inbox is checked line by line, and the bad email hangs from a fishing hook" /></picture></a>
 
 **Phishing triage toolkit**
 
@@ -128,7 +128,7 @@ Analysis of a four-email phishing campaign and a legitimate control, with a chec
 
 <br clear="left"><br>
 
-<a href="https://github.com/visalsattar/classical-cipher-breaker"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-cipher.png" /><img align="left" src="./assets/card-cipher.webp" width="38%" alt="Classical cipher breaker: a board turns KHOOR into HELLO as the letter counts on a screen line up" /></picture></a>
+<a href="https://github.com/visalsattar/classical-cipher-breaker"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-cipher-still.webp" /><img align="left" src="./assets/card-cipher.webp" width="38%" alt="Classical cipher breaker: a board turns KHOOR into HELLO as the letter counts on a screen line up" /></picture></a>
 
 **Classical cipher breaker**
 
@@ -138,7 +138,7 @@ A Caesar cipher cracker that recovers the key from ciphertext alone with frequen
 
 <br clear="left"><br>
 
-<a href="https://github.com/visalsattar/password-strength-checker"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-password.png" /><img align="left" src="./assets/card-password.webp" width="38%" alt="Password strength checker: 123456 is refused with an open red padlock, then a longer password closes a green one" /></picture></a>
+<a href="https://github.com/visalsattar/password-strength-checker"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-password-still.webp" /><img align="left" src="./assets/card-password.webp" width="38%" alt="Password strength checker: 123456 is refused with an open red padlock, then a longer password closes a green one" /></picture></a>
 
 **Password strength checker**
 
@@ -152,7 +152,7 @@ A command-line checker that rejects 10,000 known leaked passwords and gives spec
 
 ### Writeups
 
-<a href="https://visalsattar.github.io/writeups/cic-friday-ddos-wireshark/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/writeup-ddos.png" /><img align="left" src="./assets/writeup-ddos.webp" width="38%" alt="Writeup 1, finding a DDoS flood: three machines push red packets through a firewall until a web server overheats" /></picture></a>
+<a href="https://visalsattar.github.io/writeups/cic-friday-ddos-wireshark/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/writeup-ddos-still.webp" /><img align="left" src="./assets/writeup-ddos.webp" width="38%" alt="Writeup 1, finding a DDoS flood: three machines push red packets through a firewall until a web server overheats" /></picture></a>
 
 **Finding the DDoS in CIC's Friday capture with Wireshark**
 
@@ -162,7 +162,7 @@ Analysis of 30 minutes of the public CIC-IDS2017 dataset, where I isolated 95,68
 
 <br clear="left"><br>
 
-<a href="https://visalsattar.github.io/writeups/cic-friday-botnet-beaconing-wireshark/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/writeup-botnet.png" /><img align="left" src="./assets/writeup-botnet.webp" width="38%" alt="Writeup 2, finding botnet beaconing: an unattended computer calls a locked server on a timer while a white cat sleeps" /></picture></a>
+<a href="https://visalsattar.github.io/writeups/cic-friday-botnet-beaconing-wireshark/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/writeup-botnet-still.webp" /><img align="left" src="./assets/writeup-botnet.webp" width="38%" alt="Writeup 2, finding botnet beaconing: an unattended computer calls a locked server on a timer while a white cat sleeps" /></picture></a>
 
 **Finding botnet beaconing in CIC's Friday capture with Wireshark**
 
@@ -176,7 +176,7 @@ Analysis of the same 30 minutes, where I found five internal machines calling on
 
 ### Experience
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/experience.png" /><img src="./assets/experience.webp" width="100%" alt="Web Development and Database Intern, Bureau of Agriculture Information KP, June to December 2023: an office desk with a web page on a monitor and a phone, and a tractor in the field outside" /></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/experience-still.webp" /><img src="./assets/experience.webp" width="100%" alt="Web Development and Database Intern, Bureau of Agriculture Information KP, June to December 2023: an office desk with a web page on a monitor and a phone, and a tractor in the field outside" /></picture>
 
 **Web Development & Database Intern | Bureau of Agriculture Information KP, Peshawar, Pakistan**
 *Jun 2023 to Dec 2023*
@@ -188,7 +188,7 @@ Analysis of the same 30 minutes, where I found five internal machines calling on
 
 ### Certifications
 
-<a href="https://www.credly.com/go/uoRYycZS"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/certifications.png" /><img src="./assets/certifications.webp" width="100%" alt="Google Cybersecurity Professional Certificate, May 2026, done. CompTIA Security+, exam planned for early 2027." /></picture></a>
+<a href="https://www.credly.com/go/uoRYycZS"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/certifications-still.webp" /><img src="./assets/certifications.webp" width="100%" alt="Google Cybersecurity Professional Certificate, May 2026, done. CompTIA Security+, exam planned for early 2027." /></picture></a>
 
 - **Google Cybersecurity Professional Certificate**, Google (Coursera), completed May 2026 · [Verify on Credly ↗](https://www.credly.com/go/uoRYycZS)
 - **CompTIA Security+**, in progress, exam planned for early 2027
