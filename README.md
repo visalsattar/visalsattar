@@ -19,17 +19,13 @@ I'm looking for entry-level roles in penetration testing, security engineering o
 
 My [portfolio site](https://visalsattar.github.io) has a step-through demo of my intrusion detection system, a terminal you can type into and an AI-guard puzzle.
 
-### Skills
+### <img src="./assets/heading-skills.svg" height="34" alt="Skills" />
 
-- **Security:** network traffic analysis, intrusion detection, phishing email analysis
-- **Machine learning for security:** scikit-learn, TensorFlow, YOLOv8
-- **Languages:** Python, SQL, PowerShell
-- **Tools:** Scapy, Npcap, Flask, Redis, Docker, Linux, Git
-- **AI-assisted development:** Claude Code, Codex, Gemini
+<p align="center"><img src="./assets/skills.svg" width="600" alt="Skills. Security: network traffic analysis, intrusion detection, phishing email analysis. Machine learning for security: scikit-learn, TensorFlow, YOLOv8. Languages: Python, SQL, PowerShell. Tools: Scapy, Npcap, Flask, Redis, Docker, Linux, Git. AI-assisted development: Claude Code, Codex, Gemini." /></p>
 
 ---
 
-### Projects
+### <img src="./assets/heading-projects.svg" height="34" alt="Projects" />
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ids-pipeline-still.webp" />
@@ -75,7 +71,7 @@ graph LR
 
 </details>
 
-**Tech Stack:** Python 3.11 | Scapy | Npcap | TensorFlow/Keras | scikit-learn | Flask | Redis Streams | Socket.IO | React | Docker Compose
+**Tech stack:** `Python 3.11` `Scapy` `Npcap` `TensorFlow/Keras` `scikit-learn` `Flask` `Redis Streams` `Socket.IO` `React` `Docker Compose`
 
 ---
 
@@ -110,11 +106,11 @@ graph LR
 
 </details>
 
-**Tech Stack:** Python | YOLOv8 | PyTorch | OpenCV | Flask | Google Colab
+**Tech stack:** `Python` `YOLOv8` `PyTorch` `OpenCV` `Flask` `Google Colab`
 
 ---
 
-### Small projects
+### <img src="./assets/heading-small.svg" height="34" alt="Small projects" />
 
 Security side projects, Oct to Nov 2026
 
@@ -150,7 +146,7 @@ A command-line checker that rejects 10,000 known leaked passwords and gives spec
 
 ---
 
-### Writeups
+### <img src="./assets/heading-writeups.svg" height="34" alt="Writeups" />
 
 <a href="https://visalsattar.github.io/writeups/cic-friday-ddos-wireshark/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/writeup-ddos-still.webp" /><img align="left" src="./assets/writeup-ddos.webp" width="38%" alt="Writeup 1, finding a DDoS flood: three machines push red packets through a firewall until a web server overheats" /></picture></a>
 
@@ -174,7 +170,7 @@ Analysis of the same 30 minutes, where I found five internal machines calling on
 
 ---
 
-### Experience
+### <img src="./assets/heading-experience.svg" height="34" alt="Experience" />
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/experience-still.webp" /><img src="./assets/experience.webp" width="100%" alt="Web Development and Database Intern, Bureau of Agriculture Information KP, June to December 2023: an office desk with a web page on a monitor and a phone, and a tractor in the field outside" /></picture>
 
@@ -186,7 +182,7 @@ Analysis of the same 30 minutes, where I found five internal machines calling on
 
 ---
 
-### Certifications
+### <img src="./assets/heading-certifications.svg" height="34" alt="Certifications" />
 
 <a href="https://www.credly.com/go/uoRYycZS"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/certifications-still.webp" /><img src="./assets/certifications.webp" width="100%" alt="Google Cybersecurity Professional Certificate, May 2026, done. CompTIA Security+, exam planned for early 2027." /></picture></a>
 
