@@ -107,7 +107,17 @@ graph LR
 
 ---
 
-**Security internship projects** · DecodeLabs cybersecurity internship, Oct to Nov 2026
+### Security internship projects
+
+DecodeLabs cybersecurity internship, Oct to Nov 2026
+
+<div align="center">
+
+<a href="https://github.com/visalsattar/phishing-triage-toolkit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-phishing.png" /><img src="./assets/card-phishing.webp" width="32%" alt="Phishing triage toolkit: an inbox is checked line by line, and the bad email hangs from a fishing hook" /></picture></a>
+<a href="https://github.com/visalsattar/classical-cipher-breaker"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-cipher.png" /><img src="./assets/card-cipher.webp" width="32%" alt="Classical cipher breaker: a board turns KHOOR into HELLO as the letter counts on a screen line up" /></picture></a>
+<a href="https://github.com/visalsattar/password-strength-checker"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-password.png" /><img src="./assets/card-password.webp" width="32%" alt="Password strength checker: 123456 is refused with an open red padlock, then a longer password closes a green one" /></picture></a>
+
+</div>
 
 - **[Phishing triage toolkit](https://github.com/visalsattar/phishing-triage-toolkit)**: analysis of a four-email phishing campaign and a legitimate control, with a checklist for non-technical staff and a SOC decision tree.
 - **[Classical cipher breaker](https://github.com/visalsattar/classical-cipher-breaker)**: a Caesar cipher cracker that recovers the key from ciphertext alone with frequency analysis.
@@ -117,12 +127,21 @@ graph LR
 
 ### Writeups
 
+<div align="center">
+
+<a href="https://visalsattar.github.io/writeups/cic-friday-ddos-wireshark/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/writeup-ddos.png" /><img src="./assets/writeup-ddos.webp" width="49%" alt="Writeup 1, finding a DDoS flood: three machines push red packets through a firewall until a web server overheats" /></picture></a>
+<a href="https://visalsattar.github.io/writeups/cic-friday-botnet-beaconing-wireshark/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/writeup-botnet.png" /><img src="./assets/writeup-botnet.webp" width="49%" alt="Writeup 2, finding botnet beaconing: an unattended computer calls a locked server on a timer while a white cat sleeps" /></picture></a>
+
+</div>
+
 - **[Finding the DDoS in CIC's Friday capture with Wireshark](https://visalsattar.github.io/writeups/cic-friday-ddos-wireshark/)**: analysis of 30 minutes of the public CIC-IDS2017 dataset, where I isolated 95,683 connection attempts to port 80 on one web server, about 81 every second.
 - **[Finding botnet beaconing in CIC's Friday capture with Wireshark](https://visalsattar.github.io/writeups/cic-friday-botnet-beaconing-wireshark/)**: analysis of the same 30 minutes, where I found five internal machines calling one outside server on port 8080, and measured one of them trying almost exactly every 101 seconds.
 
 ---
 
 ### Experience
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/experience.png" /><img src="./assets/experience.webp" width="100%" alt="Web Development and Database Intern, Bureau of Agriculture Information KP, June to December 2023: an office desk with a web page on a monitor and a phone, and a tractor in the field outside" /></picture>
 
 **Web Development & Database Intern | Bureau of Agriculture Information KP, Peshawar, Pakistan**
 *Jun 2023 to Dec 2023*
@@ -133,6 +152,8 @@ graph LR
 ---
 
 ### Certifications
+
+<a href="https://www.credly.com/go/uoRYycZS"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/certifications.png" /><img src="./assets/certifications.webp" width="100%" alt="Google Cybersecurity Professional Certificate, May 2026, done. CompTIA Security+, exam planned for early 2027." /></picture></a>
 
 - **Google Cybersecurity Professional Certificate**, Google (Coursera), completed May 2026 · [Verify on Credly ↗](https://www.credly.com/go/uoRYycZS)
 - **CompTIA Security+**, in progress, exam planned for early 2027
