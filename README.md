@@ -5,10 +5,11 @@
   <img src="./assets/title-screen.webp" width="100%" alt="Visal Sattar. Computer Science Graduate | Cybersecurity | Focused on Offensive Security &amp; AI Red Teaming. Pixel art room at night: a person works at a computer that watches network traffic, a white cat sits on the rug, and a window looks out over the city." />
 </picture>
 
-<a href="mailto:visalsattar.dev@gmail.com"><img src="./assets/connect-email.svg" width="24%" alt="Email visalsattar.dev@gmail.com" /></a>
-<a href="https://visalsattar.github.io"><img src="./assets/connect-portfolio.svg" width="24%" alt="Portfolio site visalsattar.github.io" /></a>
-<a href="https://linkedin.com/in/visalsattar"><img src="./assets/connect-linkedin.svg" width="24%" alt="LinkedIn in/visalsattar" /></a>
-<a href="https://visalsattar.github.io/assets/Visal_Sattar_CV.pdf"><img src="./assets/connect-cv.svg" width="24%" alt="Download CV (PDF)" /></a>
+<a href="mailto:visalsattar.dev@gmail.com"><img src="./assets/connect-email.svg" width="18%" alt="Email visalsattar.dev@gmail.com" /></a>
+<a href="https://visalsattar.github.io"><img src="./assets/connect-portfolio.svg" width="18%" alt="Portfolio site visalsattar.github.io" /></a>
+<a href="https://linkedin.com/in/visalsattar"><img src="./assets/connect-linkedin.svg" width="18%" alt="LinkedIn in/visalsattar" /></a>
+<a href="https://x.com/visalsattardev"><img src="./assets/connect-x.svg" width="18%" alt="X @visalsattardev" /></a>
+<a href="https://visalsattar.github.io/assets/Visal_Sattar_CV.pdf"><img src="./assets/connect-cv.svg" width="18%" alt="Download CV (PDF)" /></a>
 
 </div>
 
@@ -16,15 +17,19 @@ I'm a Computer Science graduate (BS, The University of Agriculture, Peshawar, Oc
 
 I'm looking for entry-level roles in penetration testing, security engineering or security analysis: on-site in Pakistan, remote, or abroad.
 
-**Skills:** network traffic analysis · intrusion detection · phishing email analysis · machine learning for security · Python · Scapy · Npcap · scikit-learn · TensorFlow · YOLOv8 · Flask · Redis · Docker · SQL · Linux · PowerShell · Git · AI-assisted development (Claude Code, Codex, Gemini)
+My [portfolio site](https://visalsattar.github.io) has a step-through demo of my intrusion detection system, a terminal you can type into and an AI-guard puzzle.
 
-<p align="center"><img src="./assets/player-stats.svg" width="460" alt="Measured results from my intrusion detection system: 99.4% replay recall, up from 52% after I fixed three feature-extraction bugs, on mostly training-period traffic; a real flood from my phone caught within 1 second by my rate rule after the ML models missed it; 99.50% F1 for the Random Forest on a held-out CICIDS2017 split, DDoS only; 284 automated tests, all passing" /></p>
+### Skills
+
+- **Security:** network traffic analysis, intrusion detection, phishing email analysis
+- **Machine learning for security:** scikit-learn, TensorFlow, YOLOv8
+- **Languages:** Python, SQL, PowerShell
+- **Tools:** Scapy, Npcap, Flask, Redis, Docker, Linux, Git
+- **AI-assisted development:** Claude Code, Codex, Gemini
 
 ---
 
 ### Projects
-
-My [portfolio site](https://visalsattar.github.io) has a step-through demo of the IDS, a terminal you can type into and an AI-guard puzzle.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ids-pipeline.png" />
@@ -34,6 +39,8 @@ My [portfolio site](https://visalsattar.github.io) has a step-through demo of th
 **[Repository →](https://github.com/visalsattar/AI-Based-Intrusion-Detection-System-for-Real-Time-Threat-Detection)** · Final-year project, Jan 2025 to May 2026, with further testing and fixes up to the viva (5 Oct 2026)
 
 A real-time pipeline that captures network traffic, scores it with a Random Forest and an Autoencoder trained on CICIDS2017, and sends enriched alerts to a React dashboard. A CNN was trained offline for comparison and is not part of the live pipeline.
+
+<p align="center"><img src="./assets/player-stats.svg" width="460" alt="Measured results from my intrusion detection system: 99.4% replay recall, up from 52% after I fixed three feature-extraction bugs, on mostly training-period traffic; a real flood from my phone caught within 1 second by my rate rule after the ML models missed it; 99.50% F1 for the Random Forest on a held-out CICIDS2017 split, DDoS only; 284 automated tests, all passing" /></p>
 
 <details>
 <summary><b>Details: how it works, results, testing and known limits</b></summary>
@@ -107,7 +114,17 @@ graph LR
 
 ---
 
-**Security internship projects** · DecodeLabs cybersecurity internship, Oct to Nov 2026
+### Security internship projects
+
+DecodeLabs cybersecurity internship, Oct to Nov 2026
+
+<div align="center">
+
+<a href="https://github.com/visalsattar/phishing-triage-toolkit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-phishing.png" /><img src="./assets/card-phishing.webp" width="32%" alt="Phishing triage toolkit: an inbox is checked line by line, and the bad email hangs from a fishing hook" /></picture></a>
+<a href="https://github.com/visalsattar/classical-cipher-breaker"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-cipher.png" /><img src="./assets/card-cipher.webp" width="32%" alt="Classical cipher breaker: a board turns KHOOR into HELLO as the letter counts on a screen line up" /></picture></a>
+<a href="https://github.com/visalsattar/password-strength-checker"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-password.png" /><img src="./assets/card-password.webp" width="32%" alt="Password strength checker: 123456 is refused with an open red padlock, then a longer password closes a green one" /></picture></a>
+
+</div>
 
 - **[Phishing triage toolkit](https://github.com/visalsattar/phishing-triage-toolkit)**: analysis of a four-email phishing campaign and a legitimate control, with a checklist for non-technical staff and a SOC decision tree.
 - **[Classical cipher breaker](https://github.com/visalsattar/classical-cipher-breaker)**: a Caesar cipher cracker that recovers the key from ciphertext alone with frequency analysis.
@@ -117,11 +134,21 @@ graph LR
 
 ### Writeups
 
+<div align="center">
+
+<a href="https://visalsattar.github.io/writeups/cic-friday-ddos-wireshark/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/writeup-ddos.png" /><img src="./assets/writeup-ddos.webp" width="49%" alt="Writeup 1, finding a DDoS flood: three machines push red packets through a firewall until a web server overheats" /></picture></a>
+<a href="https://visalsattar.github.io/writeups/cic-friday-botnet-beaconing-wireshark/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/writeup-botnet.png" /><img src="./assets/writeup-botnet.webp" width="49%" alt="Writeup 2, finding botnet beaconing: an unattended computer calls a locked server on a timer while a white cat sleeps" /></picture></a>
+
+</div>
+
 - **[Finding the DDoS in CIC's Friday capture with Wireshark](https://visalsattar.github.io/writeups/cic-friday-ddos-wireshark/)**: analysis of 30 minutes of the public CIC-IDS2017 dataset, where I isolated 95,683 connection attempts to port 80 on one web server, about 81 every second.
+- **[Finding botnet beaconing in CIC's Friday capture with Wireshark](https://visalsattar.github.io/writeups/cic-friday-botnet-beaconing-wireshark/)**: analysis of the same 30 minutes, where I found five internal machines calling one outside server on port 8080, and measured one of them trying almost exactly every 101 seconds.
 
 ---
 
 ### Experience
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/experience.png" /><img src="./assets/experience.webp" width="100%" alt="Web Development and Database Intern, Bureau of Agriculture Information KP, June to December 2023: an office desk with a web page on a monitor and a phone, and a tractor in the field outside" /></picture>
 
 **Web Development & Database Intern | Bureau of Agriculture Information KP, Peshawar, Pakistan**
 *Jun 2023 to Dec 2023*
@@ -132,6 +159,8 @@ graph LR
 ---
 
 ### Certifications
+
+<a href="https://www.credly.com/go/uoRYycZS"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/certifications.png" /><img src="./assets/certifications.webp" width="100%" alt="Google Cybersecurity Professional Certificate, May 2026, done. CompTIA Security+, exam planned for early 2027." /></picture></a>
 
 - **Google Cybersecurity Professional Certificate**, Google (Coursera), completed May 2026 · [Verify on Credly ↗](https://www.credly.com/go/uoRYycZS)
 - **CompTIA Security+**, in progress, exam planned for early 2027
