@@ -75,6 +75,30 @@ graph LR
 
 ---
 
+<a href="https://zehnacademy.vercel.app"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/zehn-academy-still.webp" />
+  <img src="./assets/zehn-academy.webp" width="100%" alt="Zehn Academy, free courses in simple English: a pixel art classroom where a mind lights up on a board between an English Z and an Urdu letter, a quiz is ticked off on a laptop, and a padlock closes" />
+</picture></a>
+
+**[Open the site →](https://zehnacademy.vercel.app)** · Personal project, Dec 2026, ongoing
+
+A free learning site with 130+ courses in simple English, most of them also in Urdu. I built it for my family with Claude Code, in plain JavaScript on Supabase and Vercel. The lessons were written with AI help.
+
+<details>
+<summary><b>Details: login, quizzes and security</b></summary>
+<br>
+
+- **Login:** Email, Google or passkey, with optional two-step verification, email alerts for new devices and a page to remove devices.
+- **Quizzes:** Marked on the server, and the answers are kept out of the site's code.
+- **Browser security:** A strict Content-Security-Policy (`default-src 'none'`, scripts only from the site itself), HSTS, and framing blocked.
+- **Languages:** Simple English, with Urdu shown right to left.
+
+</details>
+
+**Tech stack:** `JavaScript` `Supabase` `Vercel`
+
+---
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/trash-sea-still.webp" />
   <img src="./assets/trash-sea.webp" width="100%" alt="Pixel art underwater scene: a diving robot shines its lamp along the sea floor, and labelled detection boxes appear around a bottle, a can and a bag" />
