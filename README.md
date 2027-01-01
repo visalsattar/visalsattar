@@ -5,11 +5,11 @@
   <img src="./assets/title-screen.webp" width="100%" alt="Visal Sattar. Computer Science Graduate | Cybersecurity | Focused on Offensive Security &amp; AI Red Teaming. Pixel art room at night: a person works at a computer that watches network traffic, a white cat sits on the rug, and a window looks out over the city." />
 </picture>
 
-<a href="mailto:visalsattar.dev@gmail.com"><img src="./assets/connect-email.svg" width="19%" alt="Email visalsattar.dev@gmail.com" /></a>
-<a href="https://visalsattar.github.io"><img src="./assets/connect-portfolio.svg" width="19%" alt="Portfolio site visalsattar.github.io" /></a>
-<a href="https://linkedin.com/in/visalsattar"><img src="./assets/connect-linkedin.svg" width="19%" alt="LinkedIn in/visalsattar" /></a>
-<a href="https://x.com/visalsattardev"><img src="./assets/connect-x.svg" width="19%" alt="X @visalsattardev" /></a>
-<a href="https://visalsattar.github.io/assets/Visal_Sattar_CV.pdf"><img src="./assets/connect-cv.svg" width="19%" alt="Download CV (PDF)" /></a>
+<a href="mailto:visalsattar.dev@gmail.com"><img src="./assets/connect-email.svg" width="18%" alt="Email visalsattar.dev@gmail.com" /></a>
+<a href="https://visalsattar.github.io"><img src="./assets/connect-portfolio.svg" width="18%" alt="Portfolio site visalsattar.github.io" /></a>
+<a href="https://linkedin.com/in/visalsattar"><img src="./assets/connect-linkedin.svg" width="18%" alt="LinkedIn in/visalsattar" /></a>
+<a href="https://x.com/visalsattardev"><img src="./assets/connect-x.svg" width="18%" alt="X @visalsattardev" /></a>
+<a href="https://visalsattar.github.io/assets/Visal_Sattar_CV.pdf"><img src="./assets/connect-cv.svg" width="18%" alt="Download CV (PDF)" /></a>
 
 </div>
 
@@ -17,12 +17,12 @@ I'm a Computer Science graduate (BS, The University of Agriculture, Peshawar, Oc
 
 I'm looking for entry-level roles in penetration testing, security engineering or security analysis: on-site in Pakistan, remote, or abroad.
 
-My [portfolio site](https://visalsattar.github.io) has a step-through demo of that system, a terminal you can type into and an AI-guard puzzle.
+My [portfolio site](https://visalsattar.github.io) has a step-through demo of my intrusion detection system, a terminal you can type into and an AI-guard puzzle.
 
 ### Skills
 
 - **Security:** network traffic analysis, intrusion detection, phishing email analysis
-- **Machine learning:** machine learning for security, scikit-learn, TensorFlow, YOLOv8
+- **Machine learning for security:** scikit-learn, TensorFlow, YOLOv8
 - **Languages:** Python, SQL, PowerShell
 - **Tools:** Scapy, Npcap, Flask, Redis, Docker, Linux, Git
 - **AI-assisted development:** Claude Code, Codex, Gemini
