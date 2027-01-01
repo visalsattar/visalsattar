@@ -118,6 +118,7 @@ graph LR
 ### Writeups
 
 - **[Finding the DDoS in CIC's Friday capture with Wireshark](https://visalsattar.github.io/writeups/cic-friday-ddos-wireshark/)**: analysis of 30 minutes of the public CIC-IDS2017 dataset, where I isolated 95,683 connection attempts to port 80 on one web server, about 81 every second.
+- **[Finding botnet beaconing in CIC's Friday capture with Wireshark](https://visalsattar.github.io/writeups/cic-friday-botnet-beaconing-wireshark/)**: analysis of the same 30 minutes, where I found five internal machines calling one outside server on port 8080, and measured one of them trying almost exactly every 101 seconds.
 
 ---
 
