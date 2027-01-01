@@ -5,10 +5,11 @@
   <img src="./assets/title-screen.webp" width="100%" alt="Visal Sattar. Computer Science Graduate | Cybersecurity | Focused on Offensive Security &amp; AI Red Teaming. Pixel art room at night: a person works at a computer that watches network traffic, a white cat sits on the rug, and a window looks out over the city." />
 </picture>
 
-<a href="mailto:visalsattar.dev@gmail.com"><img src="./assets/connect-email.svg" width="24%" alt="Email visalsattar.dev@gmail.com" /></a>
-<a href="https://visalsattar.github.io"><img src="./assets/connect-portfolio.svg" width="24%" alt="Portfolio site visalsattar.github.io" /></a>
-<a href="https://linkedin.com/in/visalsattar"><img src="./assets/connect-linkedin.svg" width="24%" alt="LinkedIn in/visalsattar" /></a>
-<a href="https://visalsattar.github.io/assets/Visal_Sattar_CV.pdf"><img src="./assets/connect-cv.svg" width="24%" alt="Download CV (PDF)" /></a>
+<a href="mailto:visalsattar.dev@gmail.com"><img src="./assets/connect-email.svg" width="19%" alt="Email visalsattar.dev@gmail.com" /></a>
+<a href="https://visalsattar.github.io"><img src="./assets/connect-portfolio.svg" width="19%" alt="Portfolio site visalsattar.github.io" /></a>
+<a href="https://linkedin.com/in/visalsattar"><img src="./assets/connect-linkedin.svg" width="19%" alt="LinkedIn in/visalsattar" /></a>
+<a href="https://x.com/visalsattardev"><img src="./assets/connect-x.svg" width="19%" alt="X @visalsattardev" /></a>
+<a href="https://visalsattar.github.io/assets/Visal_Sattar_CV.pdf"><img src="./assets/connect-cv.svg" width="19%" alt="Download CV (PDF)" /></a>
 
 </div>
 
@@ -16,15 +17,19 @@ I'm a Computer Science graduate (BS, The University of Agriculture, Peshawar, Oc
 
 I'm looking for entry-level roles in penetration testing, security engineering or security analysis: on-site in Pakistan, remote, or abroad.
 
-**Skills:** network traffic analysis · intrusion detection · phishing email analysis · machine learning for security · Python · Scapy · Npcap · scikit-learn · TensorFlow · YOLOv8 · Flask · Redis · Docker · SQL · Linux · PowerShell · Git · AI-assisted development (Claude Code, Codex, Gemini)
+My [portfolio site](https://visalsattar.github.io) has a step-through demo of that system, a terminal you can type into and an AI-guard puzzle.
 
-<p align="center"><img src="./assets/player-stats.svg" width="460" alt="Measured results from my intrusion detection system: 99.4% replay recall, up from 52% after I fixed three feature-extraction bugs, on mostly training-period traffic; a real flood from my phone caught within 1 second by my rate rule after the ML models missed it; 99.50% F1 for the Random Forest on a held-out CICIDS2017 split, DDoS only; 284 automated tests, all passing" /></p>
+### Skills
+
+- **Security:** network traffic analysis, intrusion detection, phishing email analysis
+- **Machine learning:** machine learning for security, scikit-learn, TensorFlow, YOLOv8
+- **Languages:** Python, SQL, PowerShell
+- **Tools:** Scapy, Npcap, Flask, Redis, Docker, Linux, Git
+- **AI-assisted development:** Claude Code, Codex, Gemini
 
 ---
 
 ### Projects
-
-My [portfolio site](https://visalsattar.github.io) has a step-through demo of the IDS, a terminal you can type into and an AI-guard puzzle.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ids-pipeline.png" />
@@ -34,6 +39,8 @@ My [portfolio site](https://visalsattar.github.io) has a step-through demo of th
 **[Repository →](https://github.com/visalsattar/AI-Based-Intrusion-Detection-System-for-Real-Time-Threat-Detection)** · Final-year project, Jan 2025 to May 2026, with further testing and fixes up to the viva (5 Oct 2026)
 
 A real-time pipeline that captures network traffic, scores it with a Random Forest and an Autoencoder trained on CICIDS2017, and sends enriched alerts to a React dashboard. A CNN was trained offline for comparison and is not part of the live pipeline.
+
+<p align="center"><img src="./assets/player-stats.svg" width="460" alt="Measured results from my intrusion detection system: 99.4% replay recall, up from 52% after I fixed three feature-extraction bugs, on mostly training-period traffic; a real flood from my phone caught within 1 second by my rate rule after the ML models missed it; 99.50% F1 for the Random Forest on a held-out CICIDS2017 split, DDoS only; 284 automated tests, all passing" /></p>
 
 <details>
 <summary><b>Details: how it works, results, testing and known limits</b></summary>
