@@ -75,10 +75,7 @@ graph LR
 
 ---
 
-<a href="https://zehnacademy.vercel.app"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/zehn-academy-still.webp" />
-  <img src="./assets/zehn-academy.webp" width="100%" alt="Zehn Academy, free courses in simple English: a pixel art classroom where a mind lights up on a board between an English Z and an Urdu letter, a quiz is ticked off on a laptop, and a padlock closes" />
-</picture></a>
+<a href="https://zehnacademy.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/zehn-academy-still.webp" /><img src="./assets/zehn-academy.webp" width="100%" alt="Zehn Academy, free courses in simple English: a pixel art classroom where a mind lights up on a board between an English Z and an Urdu letter, a quiz is ticked off on a laptop, and a padlock closes" /></picture></a>
 
 **[Open the site →](https://zehnacademy.vercel.app)** · Personal project, Dec 2026, ongoing
 
