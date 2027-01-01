@@ -120,27 +120,27 @@ DecodeLabs cybersecurity internship, Oct to Nov 2026
 
 <a href="https://github.com/visalsattar/phishing-triage-toolkit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-phishing.png" /><img align="left" src="./assets/card-phishing.webp" width="38%" alt="Phishing triage toolkit: an inbox is checked line by line, and the bad email hangs from a fishing hook" /></picture></a>
 
-**[Phishing triage toolkit](https://github.com/visalsattar/phishing-triage-toolkit)**
+**Phishing triage toolkit**
 
 Analysis of a four-email phishing campaign and a legitimate control, with a checklist for non-technical staff and a SOC decision tree. SPF and DKIM passed on the phishing email, but only for the attacker's own domain.
 
 **[Repository →](https://github.com/visalsattar/phishing-triage-toolkit)**
 
-<br clear="left">
+<br clear="left"><br>
 
 <a href="https://github.com/visalsattar/classical-cipher-breaker"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-cipher.png" /><img align="left" src="./assets/card-cipher.webp" width="38%" alt="Classical cipher breaker: a board turns KHOOR into HELLO as the letter counts on a screen line up" /></picture></a>
 
-**[Classical cipher breaker](https://github.com/visalsattar/classical-cipher-breaker)**
+**Classical cipher breaker**
 
 A Caesar cipher cracker that recovers the key from ciphertext alone with frequency analysis. It tries all 26 keys and keeps the one whose letter counts are closest to normal English.
 
 **[Repository →](https://github.com/visalsattar/classical-cipher-breaker)**
 
-<br clear="left">
+<br clear="left"><br>
 
 <a href="https://github.com/visalsattar/password-strength-checker"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-password.png" /><img align="left" src="./assets/card-password.webp" width="38%" alt="Password strength checker: 123456 is refused with an open red padlock, then a longer password closes a green one" /></picture></a>
 
-**[Password strength checker](https://github.com/visalsattar/password-strength-checker)**
+**Password strength checker**
 
 A command-line checker that rejects 10,000 known leaked passwords and gives specific tips. It also catches leaked words with swapped letters, such as `P@ssword1`.
 
@@ -154,17 +154,17 @@ A command-line checker that rejects 10,000 known leaked passwords and gives spec
 
 <a href="https://visalsattar.github.io/writeups/cic-friday-ddos-wireshark/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/writeup-ddos.png" /><img align="left" src="./assets/writeup-ddos.webp" width="38%" alt="Writeup 1, finding a DDoS flood: three machines push red packets through a firewall until a web server overheats" /></picture></a>
 
-**[Finding the DDoS in CIC's Friday capture with Wireshark](https://visalsattar.github.io/writeups/cic-friday-ddos-wireshark/)**
+**Finding the DDoS in CIC's Friday capture with Wireshark**
 
 Analysis of 30 minutes of the public CIC-IDS2017 dataset, where I isolated 95,683 connection attempts to port 80 on one web server, about 81 every second.
 
 **[Read this writeup →](https://visalsattar.github.io/writeups/cic-friday-ddos-wireshark/)**
 
-<br clear="left">
+<br clear="left"><br>
 
 <a href="https://visalsattar.github.io/writeups/cic-friday-botnet-beaconing-wireshark/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/writeup-botnet.png" /><img align="left" src="./assets/writeup-botnet.webp" width="38%" alt="Writeup 2, finding botnet beaconing: an unattended computer calls a locked server on a timer while a white cat sleeps" /></picture></a>
 
-**[Finding botnet beaconing in CIC's Friday capture with Wireshark](https://visalsattar.github.io/writeups/cic-friday-botnet-beaconing-wireshark/)**
+**Finding botnet beaconing in CIC's Friday capture with Wireshark**
 
 Analysis of the same 30 minutes, where I found five internal machines calling one outside server on port 8080, and measured one of them trying almost exactly every 101 seconds.
 
