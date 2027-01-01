@@ -114,9 +114,9 @@ graph LR
 
 ---
 
-### Security internship projects
+### Small projects
 
-DecodeLabs cybersecurity internship, Oct to Nov 2026
+Security side projects, Oct to Nov 2026
 
 <a href="https://github.com/visalsattar/phishing-triage-toolkit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-phishing.png" /><img align="left" src="./assets/card-phishing.webp" width="38%" alt="Phishing triage toolkit: an inbox is checked line by line, and the bad email hangs from a fishing hook" /></picture></a>
 
